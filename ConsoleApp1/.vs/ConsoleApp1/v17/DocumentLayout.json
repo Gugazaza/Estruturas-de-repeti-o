@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F19082B0-021A-497B-988E-EA156E6193DB}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\gusta\\onedrive\\documentos\\projetos\\c#\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19082B0-021A-497B-988E-EA156E6193DB}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED4D7F3-7ADB-423B-AFE8-89CD785C886A}|..\\Projeto-for\\Projeto-for.csproj|c:\\users\\gusta\\onedrive\\documentos\\projetos\\c#\\projeto-for\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48661893-F2CB-48E2-B93B-9046042C2063}|..\\Projeto Switch\\Projeto Switch.csproj|c:\\users\\gusta\\onedrive\\documentos\\projetos\\c#\\projeto-switch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49FBF16B-9804-4374-A678-71AC0F16AB9A}|..\\Projeto While\\Projeto While.csproj|c:\\users\\gusta\\onedrive\\documentos\\projetos\\c#\\projeto while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96991FB8-9CD6-4DD6-94A6-B95B1CE96E23}|Projeto-Else-If\\Projeto-Else-If.csproj|c:\\users\\gusta\\onedrive\\documentos\\projetos\\c#\\consoleapp1\\projeto-else-if\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96991FB8-9CD6-4DD6-94A6-B95B1CE96E23}|Projeto-Else-If\\Projeto-Else-If.csproj|solutionrelative:projeto-else-if\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9509714C-CB19-4843-9984-2615B1659760}|..\\Projeto-If-Elsee\\Projeto-If-Elsee.csproj|c:\\users\\gusta\\onedrive\\documentos\\projetos\\c#\\projeto-if-elsee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\Projeto-for\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Projeto-for\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\Projeto-for\\Program.cs",
+              "RelativeToolTip": "..\\Projeto-for\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:31:43.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\Projeto While\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Projeto While\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\Projeto While\\Program.cs",
+              "RelativeToolTip": "..\\Projeto While\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:15:31.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\projeto-switch\\Program.cs",
+              "RelativeDocumentMoniker": "..\\projeto-switch\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\projeto-switch\\Program.cs",
+              "RelativeToolTip": "..\\projeto-switch\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:41:44.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\ConsoleApp1\\Projeto-Else-If\\Program.cs",
+              "RelativeDocumentMoniker": "Projeto-Else-If\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\ConsoleApp1\\Projeto-Else-If\\Program.cs",
+              "RelativeToolTip": "Projeto-Else-If\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:24:46.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\Projeto-If-Elsee\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Projeto-If-Elsee\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\Projeto-If-Elsee\\Program.cs",
+              "RelativeToolTip": "..\\Projeto-If-Elsee\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:22:33.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\OneDrive\\Documentos\\Projetos\\C#\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:00:03.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

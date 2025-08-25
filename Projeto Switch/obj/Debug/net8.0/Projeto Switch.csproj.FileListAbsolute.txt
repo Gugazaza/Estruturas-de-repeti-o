@@ -1,0 +1,14 @@
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\bin\Debug\net8.0\Projeto Switch.exe
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\bin\Debug\net8.0\Projeto Switch.deps.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\bin\Debug\net8.0\Projeto Switch.runtimeconfig.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\bin\Debug\net8.0\Projeto Switch.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\bin\Debug\net8.0\Projeto Switch.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.AssemblyInfo.cs
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\refint\Projeto Switch.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\Projeto Switch.genruntimeconfig.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto Switch\obj\Debug\net8.0\ref\Projeto Switch.dll

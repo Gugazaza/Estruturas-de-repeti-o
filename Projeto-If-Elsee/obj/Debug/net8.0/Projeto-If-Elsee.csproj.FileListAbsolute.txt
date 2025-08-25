@@ -1,0 +1,14 @@
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\bin\Debug\net8.0\Projeto-If-Elsee.exe
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\bin\Debug\net8.0\Projeto-If-Elsee.deps.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\bin\Debug\net8.0\Projeto-If-Elsee.runtimeconfig.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\bin\Debug\net8.0\Projeto-If-Elsee.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\bin\Debug\net8.0\Projeto-If-Elsee.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.AssemblyInfo.cs
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\refint\Projeto-If-Elsee.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\Projeto-If-Elsee.genruntimeconfig.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-If-Elsee\obj\Debug\net8.0\ref\Projeto-If-Elsee.dll

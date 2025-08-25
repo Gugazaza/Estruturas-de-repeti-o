@@ -1,0 +1,14 @@
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\bin\Debug\net8.0\Projeto While.exe
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\bin\Debug\net8.0\Projeto While.deps.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\bin\Debug\net8.0\Projeto While.runtimeconfig.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\bin\Debug\net8.0\Projeto While.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\bin\Debug\net8.0\Projeto While.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.AssemblyInfo.cs
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\refint\Projeto While.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\Projeto While.genruntimeconfig.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto While\obj\Debug\net8.0\ref\Projeto While.dll

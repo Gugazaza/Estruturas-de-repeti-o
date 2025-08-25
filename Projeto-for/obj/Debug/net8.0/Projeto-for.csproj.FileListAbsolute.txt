@@ -1,0 +1,14 @@
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\bin\Debug\net8.0\Projeto-for.exe
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\bin\Debug\net8.0\Projeto-for.deps.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\bin\Debug\net8.0\Projeto-for.runtimeconfig.json
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\bin\Debug\net8.0\Projeto-for.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\bin\Debug\net8.0\Projeto-for.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.AssemblyInfo.cs
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\refint\Projeto-for.dll
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.pdb
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\Projeto-for.genruntimeconfig.cache
+C:\Users\gusta\OneDrive\Documentos\Projetos\C#\Projeto-for\obj\Debug\net8.0\ref\Projeto-for.dll
